@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-label="Twin Lanterns spot the difference game">
+  <header id="topbar">
+    <div id="brand">
+      <div id="brand-mark" aria-hidden="true"><span></span><span></span></div>
+      <div>
+        <h1>Twin Lanterns</h1>
+        <p>Spot the difference &middot; 4 scenes &middot; 26 hidden changes</p>
+      </div>
+    </div>
+    <section id="hud" aria-label="Game status">
+      <div class="hud-pill hud-remaining"><small>Remaining</small><strong id="remaining-count">6</strong></div>
+      <div class="hud-pill"><small>Found</small><strong id="found-count">0 / 6</strong></div>
+      <div class="hud-pill"><small>Score</small><strong id="score-count">0</strong></div>
+      <div class="hud-pill"><small>Time</small><strong id="time-count">0:00</strong></div>
+      <div class="hud-pill"><small>Misses</small><strong id="miss-count">0</strong></div>
+    </section>
+    <nav id="toolbar" aria-label="Game controls">
+      <button id="hint-button" type="button" title="Hint (H)">&#128161; Hint <b id="hint-count">3</b></button>
+      <button id="sound-button" type="button" title="Toggle sound (M)">&#128266; Sound</button>
+      <button id="restart-button" type="button" title="Restart scene (R)">&#8635; Restart</button>
+      <button id="menu-button" type="button" title="Scene menu (Esc)">&#9776; Scenes</button>
+    </nav>
+  </header>
+
+  <section id="scene-strip" aria-label="Choose a scene"></section>
+
+  <section id="stage-wrap">
+    <div id="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+    <div id="panels">
+      <figure class="panel-card">
+        <figcaption><span class="panel-tag">Original</span><span class="panel-name" id="left-caption">Harbor Dawn</span></figcaption>
+        <canvas id="left-canvas" width="1180" height="880" aria-label="Original picture. Click a difference."></canvas>
+      </figure>
+      <div id="versus-badge" aria-hidden="true">vs</div>
+      <figure class="panel-card">
+        <figcaption><span class="panel-tag tag-alt">Twin</span><span class="panel-name" id="right-caption">Harbor Dawn</span></figcaption>
+        <canvas id="right-canvas" width="1180" height="880" aria-label="Twin picture. Click a difference."></canvas>
+      </figure>
+    </div>
+    <p id="message-line" role="status" aria-live="polite">Click either picture where the twins disagree.</p>
+    <p id="keys-line">Keys: <kbd>1</kbd>&ndash;<kbd>4</kbd> scene &middot; <kbd>H</kbd> hint &middot; <kbd>R</kbd> restart &middot; <kbd>M</kbd> sound &middot; <kbd>Esc</kbd> menu &middot; wrong click &minus;15 pts</p>
+  </section>
+
+  <section id="overlay" hidden>
+    <div id="overlay-card">
+      <div id="overlay-kicker">Twin Lanterns</div>
+      <h2 id="overlay-title">Pick a scene</h2>
+      <p id="overlay-body">Two pictures, a handful of quiet changes. Find them all.</p>
+      <div id="overlay-stars" aria-hidden="true"></div>
+      <div id="overlay-actions"></div>
+    </div>
+  </section>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+</main>
+<script src="draw-helpers.js"></script>
+<script src="scene-harbor.js"></script>
+<script src="scene-observatory.js"></script>
+<script src="scene-oasis.js"></script>
+<script src="scene-reef.js"></script>
+<script src="sound-effects.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
