@@ -1,11 +1,11 @@
 # Twin Lanterns — Spot the Difference
 
-[![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/{owner}/{repo}/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/{owner}/{repo}/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
+[![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jiayil390-lang/twin-lanterns-spot-difference/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jiayil390-lang/twin-lanterns-spot-difference/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
 
 A complete spot-the-difference game for the
-[make.fun](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
+[make.fun](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
 "best spot the difference game" bounty. Two near-identical pictures sit
 side by side; click either one where the twins disagree.
 
